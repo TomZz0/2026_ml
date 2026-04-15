@@ -32,6 +32,12 @@ echo "hello world. bert encoder only." > demo.txt
 echo "transformers are powerful models for nlp." >> demo.txt
 ```
 
+如果你希望 **至少 10MB** 的文本（更接近真实预训练的感觉），可以一键生成一个公版小说拼接语料（会覆盖 `demo.txt`）：
+
+```bash
+python -m bert_mini.build_demo_corpus --out demo.txt --target_mb 10
+```
+
 ## 训练（MLM）
 
 ```bash
