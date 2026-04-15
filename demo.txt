@@ -1,0 +1,3 @@
+﻿hello world. bert encoder only.
+transformers are powerful models for nlp.
+I like to train a tiny bert model.
